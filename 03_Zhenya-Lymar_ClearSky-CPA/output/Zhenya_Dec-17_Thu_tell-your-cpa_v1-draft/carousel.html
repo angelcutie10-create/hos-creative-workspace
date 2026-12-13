@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Zhenya Dec 17 - tell your CPA v1</title>
+<style>
+@font-face{font-family:PF;src:url(assets/PlayfairDisplay-Variable.ttf);font-weight:400 900}
+@font-face{font-family:PF;src:url(assets/PlayfairDisplay-Italic-Variable.ttf);font-style:italic;font-weight:400 900}
+@font-face{font-family:PM;src:url(assets/Poppins-Medium.ttf)}
+:root{--navy:#2B4061;--slate:#5B6C82;--sky:#6BA0C6;--ice:#E7EFF6;--deep:#1E2E47}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#666;display:flex;flex-wrap:wrap;gap:30px;padding:30px}
+body.one{padding:0;gap:0}
+.s{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--navy);color:#fff;font-family:PM;padding:170px 100px 150px;display:flex;flex-direction:column;justify-content:center;flex:none}
+body.one .s{display:none} body.one .s.on{display:flex}
+.light{background:var(--ice);color:var(--navy)}
+.logo{position:absolute;top:60px;left:100px;width:230px;height:69px;background:url(assets/logo_white.png) left center/contain no-repeat}
+.light .logo{background-image:url(assets/logo_navy.png)}
+.pg{position:absolute;top:84px;right:100px;font-size:22px;letter-spacing:.2em;color:var(--sky)}
+.light .pg{color:var(--slate)}
+.handle{position:absolute;bottom:64px;left:100px;font-size:22px;color:var(--sky)}
+.light .handle{color:var(--slate)}
+.series{position:absolute;bottom:64px;right:100px;font-size:20px;letter-spacing:.2em;text-transform:uppercase;color:var(--sky)}
+.light .series{color:var(--slate)}
+h1,h2{font-family:PF;font-weight:700;line-height:1.08}
+h1 i,h2 i{font-weight:600;color:var(--sky)}
+.light h2 i{color:var(--slate)}
+/* event slides */
+.ev{display:flex;align-items:baseline;gap:22px;font-size:24px;letter-spacing:.26em;text-transform:uppercase;color:var(--sky)}
+.ev b{font-family:PF;font-size:92px;letter-spacing:0;font-weight:700;line-height:1}
+.light .ev{color:var(--slate)}
+.vis{height:430px;margin:40px 0 50px;display:flex;align-items:center;justify-content:center}
+h2{font-size:74px}
+.p{font-size:34px;line-height:1.5;color:rgba(255,255,255,.8);margin-top:28px;max-width:860px}
+.light .p{color:#3b4b66}
+.card{background:#fff;color:var(--navy);border-radius:18px;box-shadow:0 30px 60px rgba(0,0,0,.25);position:relative}
+.light .card{box-shadow:0 24px 50px rgba(43,64,97,.16)}
+.cap{font-size:18px;letter-spacing:.2em;color:var(--slate);text-transform:uppercase}
+.ln{height:11px;border-radius:6px;background:#dbe4ee;margin:14px 0}
+/* cover */
+#s1{background:linear-gradient(180deg,var(--navy),var(--deep));justify-content:flex-start;padding-top:220px}
+#s1 h1{font-size:104px}
+#s1 .sub{font-family:PF;font-style:italic;font-weight:500;font-size:60px;color:var(--sky);margin-top:24px}
+.review{position:absolute;left:140px;right:140px;bottom:-40px;height:560px;padding:50px 56px;transform:rotate(-3deg)}
+.review .t{font-family:PF;font-weight:700;font-size:44px}
+.chk{display:flex;align-items:center;gap:18px;padding:16px 0;border-bottom:1px solid #e2e8f0;font-size:24px;color:#3b4b66}
+.box{width:32px;height:32px;border:2px solid var(--sky);border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center}
+.box.on{background:var(--sky)}
+.box svg{width:20px;height:20px}
+.yr{position:absolute;right:40px;top:-22px;background:var(--navy);color:#fff;font-size:20px;letter-spacing:.14em;padding:10px 18px;border-radius:30px}
+/* takeaway */
+.big{font-size:80px}
+.div{width:120px;height:3px;background:var(--sky);margin:50px 0}
+/* cta */
+#s7{background:linear-gradient(180deg,var(--navy),var(--deep));text-align:center;align-items:center;justify-content:center}
+.biglogo{width:520px;height:156px;background:url(assets/logo_white.png) center/contain no-repeat;margin-bottom:70px}
+.btn{margin-top:60px;background:#fff;color:var(--navy);font-size:30px;padding:28px 52px;border-radius:60px}
+</style></head><body>
+
+<!-- 1 COVER -->
+<section class="s" id="s1">
+ <div class="logo"></div><span class="pg">01 / 07</span>
+ <h1>Your business changed in <i>2026.</i></h1>
+ <p class="sub">Did you tell your CPA?</p>
+ <div class="card review"><span class="yr">2026 REVIEW</span>
+  <div class="t">Annual Financial Review</div>
+  <div class="cap" style="margin:8px 0 18px">What changed this year?</div>
+  <div class="chk"><span class="box on"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span>Ownership</div>
+  <div class="chk"><span class="box on"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span>New state operations</div>
+  <div class="chk"><span class="box"></span>One-time income</div>
+  <div class="chk" style="border:none"><span class="box"></span>Retirement contributions</div>
+ </div>
+</section>
+
+<!-- 2 OWNERSHIP -->
+<section class="s light" id="s2">
+ <div class="logo"></div><span class="pg">02 / 07</span>
+ <div class="ev"><b>01</b>Ownership changes</div>
+ <div class="vis">
+  <div class="card" style="width:620px;height:400px;padding:44px 50px;transform:rotate(-3deg)">
+   <div style="font-family:PF;font-weight:700;font-size:38px">Ownership Agreement</div>
+   <div class="cap" style="margin:8px 0 22px">Membership interest transfer</div>
+   <div class="ln" style="width:92%"></div><div class="ln" style="width:84%"></div><div class="ln" style="width:70%"></div>
+   <div style="display:flex;gap:40px;margin-top:46px">
+    <div style="flex:1;border-top:2px solid var(--navy);padding-top:10px" class="cap">Buyer</div>
+    <div style="flex:1;border-top:2px solid var(--navy);padding-top:10px" class="cap">Seller</div>
+   </div>
+  </div>
+ </div>
+ <h2>You bought or sold a business <i>interest.</i></h2>
+ <p class="p">Ownership transactions can introduce new tax considerations.</p>
+ <span class="handle">@clearskycpa</span><span class="series">Beyond the Tax Return</span>
+</section>
+
+<!-- 3 STATE -->
+<section class="s" id="s3">
+ <div class="logo"></div><span class="pg">03 / 07</span>
+ <div class="ev"><b>02</b>Business expansion</div>
+ <div class="vis">
+  <svg width="760" height="420" viewBox="0 0 760 420">
+   <defs><pattern id="d" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="3" fill="rgba(255,255,255,.22)"/></pattern></defs>
+   <path d="M40 120 L150 70 L330 80 L470 60 L560 90 L640 70 L720 120 L700 210 L640 250 L620 330 L560 300 L470 330 L410 390 L360 330 L250 320 L150 300 L80 250 L50 190 Z" fill="url(#d)"/>
+   <path d="M220 200 C 320 120, 440 130, 560 190" fill="none" stroke="#6BA0C6" stroke-width="4" stroke-dasharray="12 10" stroke-linecap="round"/>
+   <g transform="translate(220,200)"><circle r="16" fill="#fff"/><circle r="7" fill="#2B4061"/><text y="-30" text-anchor="middle" font-family="PM" font-size="20" fill="#fff" letter-spacing="3">HOME STATE</text></g>
+   <g transform="translate(560,190)"><path d="M0 0 C -26 -30 -26 -70 0 -70 C 26 -70 26 -30 0 0Z" fill="#6BA0C6"/><circle cy="-46" r="9" fill="#fff"/><text y="34" text-anchor="middle" font-family="PM" font-size="20" fill="#6BA0C6" letter-spacing="3">NEW STATE</text></g>
+  </svg>
+ </div>
+ <h2>You started operating in <i>another state.</i></h2>
+ <p class="p">Your state tax obligations may have changed.</p>
+ <span class="handle">@clearskycpa</span><span class="series">Beyond the Tax Return</span>
+</section>
+
+<!-- 4 INCOME -->
+<section class="s light" id="s4">
+ <div class="logo"></div><span class="pg">04 / 07</span>
+ <div class="ev"><b>03</b>Unexpected income</div>
+ <div class="vis">
+  <div class="card" style="width:700px;padding:34px 40px;display:flex;gap:28px;align-items:center;border-radius:28px">
+   <div style="width:96px;height:96px;border-radius:24px;background:var(--navy);color:#fff;font:700 52px/96px PF;text-align:center;flex:none">$</div>
+   <div style="flex:1"><div style="display:flex;justify-content:space-between" class="cap"><span>Payment received</span><span>now</span></div>
+    <div style="font-family:PF;font-weight:700;font-size:44px;margin-top:8px">One-time deposit</div>
+    <div style="font-size:24px;color:var(--slate);margin-top:4px">Outside your usual income</div></div>
+  </div>
+ </div>
+ <h2>You received a significant <i>one-time payment.</i></h2>
+ <p class="p">Unusual income can affect your tax projections.</p>
+ <span class="handle">@clearskycpa</span><span class="series">Beyond the Tax Return</span>
+</section>
+
+<!-- 5 RETIREMENT -->
+<section class="s" id="s5">
+ <div class="logo"></div><span class="pg">05 / 07</span>
+ <div class="ev"><b>04</b>Retirement contributions</div>
+ <div class="vis">
+  <div style="position:relative;width:640px;height:400px">
+   <div class="card" style="position:absolute;left:60px;top:30px;width:520px;height:360px;transform:rotate(5deg);opacity:.55"></div>
+   <div class="card" style="position:absolute;left:40px;top:20px;width:540px;height:370px;padding:44px 50px;transform:rotate(-3deg)">
+    <div style="font-family:PF;font-weight:700;font-size:38px">Retirement Plan</div>
+    <div class="cap" style="margin:8px 0 26px">Contribution election</div>
+    <div class="ln" style="width:90%"></div><div class="ln" style="width:76%"></div>
+    <div style="display:flex;gap:16px;margin-top:34px">
+     <span style="font-size:21px;padding:10px 16px;border-radius:30px;background:var(--ice);white-space:nowrap">Eligibility</span>
+     <span style="font-size:21px;padding:10px 16px;border-radius:30px;background:var(--ice);white-space:nowrap">Timing</span>
+     <span style="font-size:21px;padding:10px 16px;border-radius:30px;background:var(--ice);white-space:nowrap">Tax treatment</span>
+    </div>
+   </div>
+  </div>
+ </div>
+ <h2>You made or changed plans for <i>retirement contributions.</i></h2>
+ <p class="p">Eligibility, contribution timing, and tax treatment may affect your year-end strategy.</p>
+ <span class="handle">@clearskycpa</span><span class="series">Beyond the Tax Return</span>
+</section>
+
+<!-- 6 TAKEAWAY -->
+<section class="s light" id="s6" style="justify-content:center">
+ <div class="logo"></div><span class="pg">06 / 07</span>
+ <div class="ev" style="font-size:24px">The financial takeaway</div>
+ <div style="display:flex;gap:18px;margin:46px 0 54px">
+  <div class="card" style="flex:1;padding:30px 32px"><div class="cap">Last year</div><div style="font-family:PF;font-weight:700;font-size:40px;margin-top:10px;color:var(--slate);text-decoration:line-through">2025 strategy</div></div>
+  <div class="card" style="flex:1;padding:30px 32px;background:var(--navy);color:#fff"><div class="cap" style="color:var(--sky)">This year</div><div style="font-family:PF;font-weight:700;font-size:40px;margin-top:10px">2026 circumstances</div></div>
+ </div>
+ <h2 class="big">Don't assume last year's tax strategy still fits <i>this year's circumstances.</i></h2>
+ <div class="div" style="background:var(--slate)"></div>
+ <p class="p" style="margin-top:0">Review what's changed before making your next financial decision.</p>
+ <span class="handle">@clearskycpa</span><span class="series">Beyond the Tax Return</span>
+</section>
+
+<!-- 7 CTA -->
+<section class="s" id="s7">
+ <span class="pg">07 / 07</span>
+ <div class="biglogo"></div>
+ <h2 style="font-size:80px">Your CPA should know more than your <i>annual numbers.</i></h2>
+ <p class="p" style="margin-left:auto;margin-right:auto">Your financial strategy should evolve with your business.</p>
+ <span class="btn">Book a discovery call with ClearSky CPA →</span>
+ <span class="handle" style="left:0;right:0;text-align:center">clearskycpa.com</span>
+</section>
+
+<script>const q=new URLSearchParams(location.search).get('s');if(q){document.body.classList.add('one');document.getElementById('s'+q).classList.add('on')}</script>
+</body></html>

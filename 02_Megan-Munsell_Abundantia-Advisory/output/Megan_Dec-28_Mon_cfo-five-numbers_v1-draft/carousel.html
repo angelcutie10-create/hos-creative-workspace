@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Megan Dec 28 - CFO five numbers v1</title>
+<style>
+@font-face{font-family:"Micaroline";src:url(micaroline-regular.otf)}
+:root{--forest:#20291A;--cream:#F8F5EC;--sage:#D3D4C5;--olive:#A6A486;}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#555;display:flex;flex-wrap:wrap;gap:30px;padding:30px}
+body.one{padding:0;gap:0;background:var(--forest)}
+.slide{position:relative;width:1080px;height:1350px;padding:110px 96px;color:var(--cream);font-family:"Work Sans",sans-serif;background:var(--forest);display:flex;flex-direction:column;justify-content:center;flex:none;overflow:hidden}
+body.one .slide{display:none} body.one .slide.on{display:flex}
+.deco{font-family:"Micaroline";font-weight:400;text-transform:uppercase;letter-spacing:.02em;line-height:.98}
+.logo{position:absolute;top:56px;left:50%;transform:translateX(-50%);width:230px;height:63px;background:url(logo_light.png) center/contain no-repeat}
+.frame{position:absolute;inset:34px;border:1px solid rgba(166,164,134,.45);pointer-events:none}
+.num{position:absolute;bottom:60px;right:96px;font-size:20px;color:var(--olive);letter-spacing:.2em}
+.handle{position:absolute;bottom:60px;left:96px;font-size:20px;color:var(--olive);letter-spacing:.08em}
+.hl{color:var(--olive)}
+/* metric slides */
+.idx{font-family:"Micaroline";font-size:210px;line-height:.8;color:var(--olive)}
+.mname{font-size:128px;margin-top:40px}
+.rule{width:120px;height:2px;background:var(--olive);margin:46px 0}
+.body{font-size:38px;line-height:1.5;color:var(--sage);max-width:860px}
+.use{margin-top:34px;font-size:24px;letter-spacing:.26em;text-transform:uppercase;color:var(--olive);font-weight:500}
+.use b{display:block;margin-top:12px;font-size:34px;letter-spacing:0;text-transform:none;color:var(--cream);font-weight:500;line-height:1.4}
+.light{background:var(--cream);color:var(--forest)}
+.light .logo{background-image:url(logo_dark.png);width:220px;height:73px}
+.light .frame{border-color:rgba(32,41,26,.3)}
+.light .body{color:#3b4433}.light .use{color:#6f6d4f}.light .use b{color:var(--forest)}
+.light .idx,.light .num,.light .handle{color:#6f6d4f}
+/* cover */
+#s1{padding:0;justify-content:flex-end}
+#s1 .photo{position:absolute;inset:0;background:url(cover.jpg) 78% 52%/165% auto}
+#s1 .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(32,41,26,.25) 0%,rgba(32,41,26,0) 22%,rgba(32,41,26,.35) 45%,rgba(32,41,26,.94) 64%,var(--forest) 100%)}
+#s1 .logo{width:300px;height:82px;top:64px;filter:drop-shadow(0 1px 10px rgba(0,0,0,.4))}
+#s1 .txt{position:relative;padding:0 80px 110px;text-align:center}
+#s1 h1{font-size:92px;color:var(--cream)}
+#s1 .sub{font-size:32px;color:var(--sage);margin-top:24px}
+/* bid estimate card */
+.bid{position:absolute;left:64px;top:230px;width:400px;background:var(--cream);color:var(--forest);border-radius:10px;padding:28px 30px 24px;box-shadow:0 24px 50px rgba(0,0,0,.35);transform:rotate(-4deg);font-size:21px}
+.bid .t{font-family:"Micaroline";font-size:38px;letter-spacing:.04em}
+.bid .m{font-size:16px;letter-spacing:.18em;text-transform:uppercase;color:#6f6d4f;margin:6px 0 16px}
+.bid .r{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid rgba(32,41,26,.15)}
+.bid .r.tot{border:none;border-top:2px solid var(--forest);margin-top:6px;padding-top:12px;font-weight:600}
+.bid .st{position:absolute;right:-16px;top:-18px;background:var(--olive);color:var(--forest);font-size:15px;letter-spacing:.2em;font-weight:600;padding:9px 14px;border-radius:4px;transform:rotate(6deg)}
+</style></head><body>
+
+<!-- 1 COVER -->
+<section class="slide" id="s1">
+ <div class="photo"></div><div class="shade"></div>
+ <div class="logo"></div>
+ <div class="bid"><span class="st">REVIEW</span>
+  <div class="t">BID ESTIMATE</div><div class="m">Commercial build-out</div>
+  <div class="r"><span>Labor</span><span>$86,400</span></div>
+  <div class="r"><span>Materials</span><span>$112,750</span></div>
+  <div class="r"><span>Subcontractors</span><span>$64,300</span></div>
+  <div class="r tot"><span>Total bid</span><span>$318,500</span></div>
+ </div>
+ <div class="txt">
+  <h1 class="deco">If I were the CFO of a <span class="hl">$1M business,</span> these are the first five numbers I'd review.</h1>
+ </div>
+</section>
+
+<!-- 2 -->
+<section class="slide" id="s2">
+ <div class="frame"></div><div class="logo"></div>
+ <div class="idx">01</div>
+ <div class="deco mname">Gross margin<br><span class="hl">by job</span></div>
+ <div class="rule"></div>
+ <p class="body">After labor, materials and subcontractors, which jobs earned the strongest margins?</p>
+ <p class="use">How I'd use it<b>Price similar bids using those results.</b></p>
+ <span class="handle">@meganmunsellofficial</span><span class="num">02 / 06</span>
+</section>
+
+<!-- 3 -->
+<section class="slide light" id="s3">
+ <div class="frame"></div><div class="logo"></div>
+ <div class="idx">02</div>
+ <div class="deco mname">Operating<br>profit</div>
+ <div class="rule" style="background:#6f6d4f"></div>
+ <p class="body">How much did the firm earn after job costs and overhead?</p>
+ <p class="use">How I'd use it<b>Check whether current pricing supports the profit the owner wants.</b></p>
+ <span class="handle">@meganmunsellofficial</span><span class="num">03 / 06</span>
+</section>
+
+<!-- 4 -->
+<section class="slide" id="s4">
+ <div class="frame"></div><div class="logo"></div>
+ <div class="idx">03</div>
+ <div class="deco mname">Cash available<br><span class="hl">today</span></div>
+ <div class="rule"></div>
+ <p class="body">After setting aside cash for upcoming payroll, taxes and other committed expenses, how much can we put toward starting the next job?</p>
+ <span class="handle">@meganmunsellofficial</span><span class="num">04 / 06</span>
+</section>
+
+<!-- 5 -->
+<section class="slide light" id="s5">
+ <div class="frame"></div><div class="logo"></div>
+ <div class="idx">04</div>
+ <div class="deco mname">Overdue<br>invoices</div>
+ <div class="rule" style="background:#6f6d4f"></div>
+ <p class="body">How much is overdue, and from whom?</p>
+ <p class="use">How I'd use it<b>A repeat customer's payment history helps me decide what deposit to request on their next bid.</b></p>
+ <span class="handle">@meganmunsellofficial</span><span class="num">05 / 06</span>
+</section>
+
+<!-- 6 -->
+<section class="slide" id="s6">
+ <div class="frame"></div><div class="logo"></div>
+ <div class="idx">05</div>
+ <div class="deco mname" style="font-size:112px">Lowest projected<br><span class="hl">cash balance</span></div>
+ <div class="rule"></div>
+ <p class="body">If we win this bid, how low will cash fall over the next 13 weeks?</p>
+ <p class="use">How I'd use it<b>Set the start date and progress payment terms.</b></p>
+ <span class="handle">@meganmunsellofficial</span><span class="num">06 / 06</span>
+</section>
+
+<script>const s=new URLSearchParams(location.search).get('s');if(s){document.body.classList.add('one');document.getElementById('s'+s).classList.add('on')}</script>
+</body></html>

@@ -1,0 +1,11 @@
+# Raw client footage and photos (kept in Google Drive)
+**/raw/
+*.mp4
+*.mov
+*.MOV
+*.heic
+*.HEIC
+*.zip
+# System and local settings
+.DS_Store
+.claude/settings.local.json
